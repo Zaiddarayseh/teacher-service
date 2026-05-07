@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: teacher-management-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/teacher-management
+server:
+  port: 8081
+  servlet:
+    context-path: /teacher/management/v1
